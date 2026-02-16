@@ -1,0 +1,3 @@
+class Default_Constructor{
+	
+}
